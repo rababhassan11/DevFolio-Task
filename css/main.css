@@ -1,0 +1,380 @@
+/*---------------------- global styles---------------------------*/
+*,
+*::before,
+*::after {
+    margin: 0%;
+    padding: 0%;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--primary-font);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul,
+ol {
+    list-style: none;
+    padding-left: 0%;
+}
+
+:root {
+    --primary-font: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --white-color: white;
+    --headings-color: rgb(30, 30, 30);
+    --p-color: rgb(78, 78, 78);
+    --primary-blue: #0078FF;
+    --secondary-blue: #CDE1F8;
+}
+
+p,
+ul {
+    color: var(--p-color);
+}
+
+h3 {
+    font-weight: 700;
+    font-size: 48px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 22px;
+}
+
+.titles {
+    position: relative;
+}
+
+.p-after::after {
+    content: "";
+    width: 40px;
+    height: 5px;
+    background-color: var(--primary-blue);
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h5 {
+    font-weight: 500;
+    font-size: 32px;
+    padding-block: 40px;
+    position: relative;
+}
+
+h5::after {
+    content: "";
+    width: 100px;
+    height: 3.5px;
+    background-color: var(--primary-blue);
+    position: absolute;
+    top: 70%;
+    left: 0;
+}
+
+/*---------------------------- navbar---------------------------*/
+.my-nav .nav-logo {
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.my-nav .nav-link {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--p-color);
+}
+
+.my-nav .nav-link.active {
+    color: #0078FF;
+}
+
+.my-nav .nav-link:hover {
+    color: #0078FF;
+}
+
+.my-nav .nav-links {
+    height: 100vh;
+    background-color: var(--white-color);
+}
+
+.my-nav .main-list .sub-list {
+    display: none;
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+.my-nav .main-list .sub-list li a {
+    font-size: 14px;
+}
+
+.my-nav .main-list:hover .sub-list {
+    display: inline-block;
+}
+
+.deep-icon {
+    font-size: 10px;
+    vertical-align: 2px;
+}
+
+.my-nav .main-list .sub-list .deep-sub-list .deep-drop-down {
+    display: none;
+}
+
+.my-nav .main-list .sub-list .deep-sub-list:hover .deep-drop-down {
+    display: inline-block;
+}
+
+/*-------------------------- header---------------------------- */
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/hero-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.header .container .header-content {
+    font-weight: 600;
+}
+
+.header .container .header-content h1 {
+    font-size: 48px;
+}
+
+.header .container .header-content span {
+    font-size: 25px;
+}
+
+/*--------------------------- about -----------------------------*/
+.about {
+    background-color: #F5F5F5;
+}
+
+.about .inner .container {
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.2);
+}
+
+.about .inner .container .about-img .about-ul ul li span,
+.about .inner .container .about-img .progress-list .progress-title {
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--headings-color);
+}
+
+/* --------------------------services----------------------------*/
+.services {
+    background-color: #F5F5F5;
+}
+
+.services .container .inner .inner2 .item {
+    box-shadow: 0px 14px 15px -15px rgba(0, 0, 0, 0.15);
+}
+
+.services .container .inner .inner2 .card .services-icon {
+    border: 10px solid var(--primary-blue);
+    width: 120px;
+    height: 120px;
+    font-size: 40px;
+    transition: all 0.5s;
+}
+
+.services .container .inner .inner2 .card:hover .services-icon {
+    color: white;
+    background-color: var(--primary-blue);
+    border-color: var(--secondary-blue);
+}
+
+/*---------------------------statics-----------------------------*/
+.statics {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7)), url(../images/post-3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    line-height: 150%;
+}
+
+.statics .card {
+    background-color: transparent;
+}
+
+.statics .card .statics-icon {
+    width: 80px;
+    height: 80px;
+    border: 10px solid var(--secondary-blue);
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.statics .card .card-body p {
+    font-size: 32px;
+}
+
+/* --------------------------portfolio---------------------------*/
+.portfolio {
+    background-color: #F5F5F5;
+}
+
+.portfolio .container .inner .inner2 .card {
+    box-shadow: 0px 14px 15px -15px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio .container .inner .inner2 .card figure img {
+    transition: transform 1s;
+}
+
+.portfolio .container .inner .inner2 .card:hover img {
+    transform: scale(1.25);
+}
+
+.portfolio .container .inner .inner2 .card .content .caption h2 {
+    font-weight: 500;
+    font-size: 19px;
+}
+
+.portfolio .container .inner .inner2 .card .content .caption span {
+    font-weight: 400;
+    font-size: 13px;
+    color: var(--primary-blue);
+}
+
+.portfolio .container .inner .inner2 .card .content .caption span span {
+    color: rgb(78, 78, 78);
+}
+
+.portfolio .container .inner .inner2 .card .content .content-icon {
+    font-size: 40px;
+    color: var(--primary-blue);
+}
+
+/*-----------------------testimonial-----------------------------*/
+.testimonial {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7)), url("../images/overlay-bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.testimonial .container-fluid .carousel .carousel-inner .carousel-item .carousel-img-1 img {
+    width: 150px;
+    height: 150px;
+}
+
+.testimonial .container-fluid .carousel .carousel-inner .carousel-item .carousel-img-2 img {
+    width: 104px;
+    height: 152px;
+}
+
+.testimonial .container-fluid .carousel .carousel-inner .carousel-item .carousel-content span {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* ---------------------------blog------------------------------ */
+.blog {
+    background-color: #F5F5F5;
+}
+
+.blog .container .inner .inner2 .card {
+    box-shadow: 0px 14px 15px -15px rgba(0, 0, 0, 0.15);
+}
+
+.blog .container .inner .inner2 .card .card-body a {
+    font-weight: 500;
+    font-size: 21px;
+    transition: color 0.5s;
+}
+
+.blog .container .inner .inner2 .card .card-body a:hover,
+.blog .container .card .card-footer .footer-img a:hover {
+    color: var(--primary-blue);
+}
+
+.blog .container .inner .inner2 .card .card-footer .footer-img a img {
+    width: 12%;
+}
+
+.blog .container .inner .inner2 .card .card-footer .footer-img a {
+    transition: color 0.5s;
+}
+
+.blog .container .inner .inner2 .card .card-footer .footer-caption {
+    font-weight: 400;
+    font-size: 16px;
+    color:
+        rgb(78, 78, 78);
+}
+
+.blog .container .inner .inner2 .card figure .label {
+    background-color: var(--primary-blue);
+    color: white;
+    bottom: calc(0% - 6%);
+    left: 50%;
+    transform: translatex(-50%);
+}
+
+.blog .container .inner .inner2 .card figure .label h6 {
+    font-weight: 500;
+    font-size: 11px;
+}
+
+/*------------------------ contact-------------------------------*/
+.contact {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7)), url("../images/overlay-bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: drop-shadow(0px 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+.contact .inner .container {
+    box-shadow: 0px 15px 10px -5px rgba(0, 0, 0, 0.1);
+}
+
+input::placeholder {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.contact .inner .container .message form .my-btn button {
+    background-color: var(--primary-blue);
+    font-weight: 400;
+    font-size: 19px;
+    border: 3px solid transparent;
+    transition: all 0.5s;
+}
+
+.contact .inner .container .message form .my-btn button:hover {
+    background-color: #3393FF;
+    border: 5px solid var(--secondary-blue);
+}
+
+.contact .inner .container .get-in-touch ul li i {
+    color: var(--primary-blue);
+}
+
+.contact .inner .container .get-in-touch .contact-icons span {
+    border: 3.5px solid var(--primary-blue);
+}
+
+.contact .inner .container .get-in-touch .contact-icons span:hover {
+    color: white;
+    background-color: var(--primary-blue);
+    border-color: var(--secondary-blue);
+}
+
+/*----------------------------- footer---------------------------*/
+.footer {
+    background-color: #0062D3;
+}

@@ -1,0 +1,131 @@
+@media screen and (min-width:576px) {}
+
+@media screen and (min-width:768px) {
+
+    /*---------------------- header-------------------------- -- */
+    .header .container .header-content h1 {
+        font-size: 72px;
+    }
+
+    .header .container .header-content span {
+        font-size: 40px;
+    }
+
+    /*----------------------- about ---------------------------- */
+    .about .inner .container .about-content h5 {
+        padding-block: 0px;
+        padding-bottom: 24px;
+    }
+}
+
+@media screen and (min-width:992px) {
+
+    /*--------------------- navbar-------------------------------*/
+    .my-nav .nav-link {
+        color: var(--white-color);
+        position: relative;
+    }
+
+    .my-nav .nav-link.active {
+        color: white;
+        position: relative;
+    }
+
+    .my-nav .nav-link:hover {
+        color: white;
+    }
+
+    .my-nav .nav-links {
+        height: auto;
+        background-color: transparent;
+    }
+
+    .my-nav .nav-link.active::after {
+        content: "";
+        width: 40px;
+        height: 2px;
+        background-color: var(--white-color);
+        display: block;
+        position: absolute;
+        top: 90%;
+        left: 30%;
+    }
+
+    .my-nav .nav-link::after {
+        content: "";
+        width: 0px;
+        height: 2px;
+        background-color: var(--white-color);
+        display: block;
+        position: absolute;
+        top: 90%;
+        left: 30%;
+        transition: width 0.5s;
+    }
+
+    .my-nav .nav-link:hover::after {
+        width: 40px;
+    }
+
+    .my-nav .main-list {
+        position: relative;
+        cursor: pointer;
+    }
+
+    .my-nav .main-list .sub-list li a {
+        color: rgb(78, 78, 78);
+        font-size: 11px;
+    }
+
+    .my-nav .main-list .sub-list {
+        background-color: white;
+        cursor: pointer;
+        position: absolute;
+        box-shadow: none;
+    }
+
+    .deep-icon {
+        font-size: 7px;
+    }
+
+    .my-nav .main-list .sub-list .deep-sub-list .deep-drop-down {
+        position: absolute;
+        top: 20%;
+        right: 100%;
+    }
+
+    .my-nav .main-list .sub-list li a:hover {
+        color: #0078FF;
+    }
+
+    /*---------------------- header------------------------------*/
+    .header {
+        background-attachment: fixed;
+    }
+
+    /*---------------------- statics-----------------------------*/
+    .statics {
+        background-attachment: fixed;
+    }
+
+    /*----------------------- contact----------------------------*/
+    .contact {
+        background-attachment: fixed;
+    }
+
+    /*-----------------------testimonial------------------------ */
+    .testimonial {
+        background-attachment: fixed;
+    }
+
+}
+
+@media screen and (min-width:1200px) {}
+
+@media screen and (min-width:1400px) {
+
+    /*--------------------- navbar---------------------------- */
+    .my-nav .main-list .sub-list .deep-sub-list .deep-drop-down {
+        left: 100%;
+    }
+}

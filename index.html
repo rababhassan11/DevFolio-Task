@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFolio</title>
+    <!------- bootstrap framework ------->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!--------------- font -------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <!------ font awesome library icon stylesheet  ----->
+    <link rel="stylesheet" href="./css/all.css">
+    <!---------- main stylesheet -------->
+    <link rel="stylesheet" href="./css/main.css">
+    <!-------- media stylesheet --------->
+    <link rel="stylesheet" href="./css/media.css">
+
+</head>
+
+<body  data-bs-spy="scroll" data-bs-target="#navbar-example">
+    <!------------------------ navbar --------------------------->
+    <nav id="navbar-example" class="navbar navbar-expand-lg my-nav navbar-dark w-100 z-3 bg-black bg-opacity-50 position-fixed">
+        <div class="container">
+            <a class="navbar-brand fw-semibold nav-logo" href="index.html">DevFolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase nav-links">
+                    <li class="nav-item">
+                        <a class="nav-link active  ps-4" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ps-4" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ps-4" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ps-4" href="#work">Work</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ps-4" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item main-list ps-4">
+                        <a class="nav-link " href="">
+                            Drop down
+                            <i class="fa-solid fa-caret-down"></i>
+                        </a>
+                        <ul class="sub-list p-3">
+                            <li>
+                                <a class="nav-link " href="">Drop down 1</a>
+                            </li>
+                            <li class="deep-sub-list">
+                                <a class="nav-link " href="">Deep Drop down
+                                    <i class="fa-solid fa-greater-than deep-icon"></i>
+                                </a>
+                                <ul class="sub-list p-3 deep-drop-down">
+                                    <li>
+                                        <a class="nav-link" href="">Deep Drop down 1</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link" href="">Deep Drop down 2
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link" href="">Deep Drop down 3</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link" href="">Deep Drop down 4</a>
+                                    </li>
+                                    <li>
+                                        <a class="nav-link" href="">Deep Drop down 5</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a class="nav-link " href="">Drop down 2</a>
+                            </li>
+                            <li>
+                                <a class="nav-link " href="">Drop down 3</a>
+                            </li>
+                            <li>
+                                <a class="nav-link " href="">Drop down 4</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ps-4" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!------------------------ header --------------------------->
+    <header class="header vh-100 d-flex flex-wrap justify-content-center align-items-center" id="home">
+        <div class="container">
+            <div class="header-content text-white text-center">
+                <h1>I am Morgan Freeman</h1>
+                <span class="typing"> </span>
+            </div>
+        </div>
+    </header>
+
+    <!------------------------ about----------------------------->
+    <section class="about py-5" id="about">
+        <div class="inner p-2 mt-2">
+            <div class="container row bg-white px-3 py-5 mx-auto">
+                <div class="about-img col-md-6">
+                    <div class="row">
+                        <figure class="col-sm-6 ps-4">
+                            <img class=" rounded-1" src="./images/testimonial-1.jpg" alt="Morgan-Freeman">
+                        </figure>
+                        <div class="col-sm-6 about-ul">
+                            <ul>
+                                <li class="py-2 s-li">
+                                    <span>Name: </span>
+                                    Morgan Freeman
+                                </li>
+                                <li class="py-2">
+                                    <span>Profile: </span>
+                                    full stack developer
+                                </li>
+                                <li class="py-2">
+                                    <span> Email: </span>
+                                    contact@example.com
+                                </li>
+                                <li class="py-2">
+                                    <span>Phone: </span>
+                                    (617) 557-0089
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="progress-list">
+                        <p class="progress-title">Skill</p>
+                        <p>HTML 85%</p>
+                        <div class="progress rounded-0 my-3" role="progressbar" aria-label="Basic example"
+                            aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                        <p>CSS3 75%</p>
+                        <div class="progress rounded-0 my-3" role="progressbar" aria-label="Basic example"
+                            aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                        <p>PHP 50%</p>
+                        <div class="progress rounded-0 my-3" role="progressbar" aria-label="Basic example"
+                            aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 50%"></div>
+                        </div>
+                        <p>JAVASCRIPT 90%</p>
+                        <div class="progress rounded-0 my-3" role="progressbar" aria-label="Basic example"
+                            aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content col-md-6">
+                    <h5>About me</h5>
+                    <p class="lead">Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Curabitur arcu
+                        erat,
+                        accumsan
+                        id imperdiet et, porttitor at sem. Praesent sapien massa, convallis a pellentesque nec, egestas
+                        non nisi. Nulla porttitor accumsan tincidunt.</p>
+                    <p class="lead">Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor
+                        eget felis
+                        porttitor volutpat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui.
+                        porttitor at sem.</p>
+                    <p class="lead">Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in,
+                        elementum
+                        id enim.
+                        Nulla porttitor accumsan tincidunt. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------ services-------------------------->
+    <section class="services pt-5 text-center" id="services">
+        <div class="container">
+            <div class="titles">
+                <h3>Services</h3>
+                <p class="p-after">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="inner pt-4 row mt-5">
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Web Design</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Web Development</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-solid fa-chart-simple"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Photography</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-solid fa-binoculars"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Responsive Design</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-solid fa-sun"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Graphic Design</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card item py-4 px-1 rounded-4 border-0 mb-5 ">
+                        <div
+                            class="services-icon rounded-circle mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title text-uppercase">Marketing Services</h2>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci
+                                eaque
+                                autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!------------------------ statics--------------------------->
+    <section class="statics text-center py-5">
+        <div class="inner my-5 py-4 row mx-5 px-5">
+            <div class="card item border-0 text-white col-sm-3">
+                <div class="statics-icon mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <div class="card-body">
+                    <p class="card-title ">450</p>
+                    <span class="card-text">WORKS COMPLETED</span>
+                </div>
+            </div>
+            <div class="card item border-0 text-white col-sm-3">
+                <div class="statics-icon mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                    <i class="fa-regular fa-newspaper"></i>
+                </div>
+                <div class="card-body">
+                    <p class="card-title ">25</p>
+                    <span class="card-text">YEARS OF EXPERIENCE</span>
+                </div>
+            </div>
+            <div class="card item border-0 text-white col-sm-3">
+                <div class="statics-icon mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                    <i class="fa-solid fa-user-group"></i>
+                </div>
+                <div class="card-body">
+                    <p class="card-title ">550</p>
+                    <span class="card-text">TOTAL CLIENTS</span>
+                </div>
+            </div>
+            <div class="card item border-0 text-white col-sm-3">
+                <div class="statics-icon mx-auto d-flex flex-wrap justify-content-center align-items-center">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <div class="card-body">
+                    <p class="card-title ">48</p>
+                    <span class="card-text">AWARD WON</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------- portfolio-------------------------->
+    <section class="portfolio pt-5" id="work">
+        <div class="titles text-center">
+            <h3 class="mt-3">Portfolio</h3>
+            <p class="p-after">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="container">
+            <div class="inner mt-5 pt-4 row">
+                <div class="inner2 mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-1.jpg" alt="work-1">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Lorem impsum dolor</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-2.jpg" alt="work-2">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Loreda Cuno Nere</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-3.jpg" alt="work-3">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Mavrito Lana Dere</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end  col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-4.jpg" alt="work-4">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Bindo Laro Cador</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-5.jpg" alt="work-5">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Studio Lena Mado</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2  mb-5 col-md-4">
+                    <div class="card bg-white border-0 rounded-0">
+                        <figure class="overflow-hidden">
+                            <img class="w-100 d-block" src="./images/work-6.jpg" alt="work-6">
+                        </figure>
+                        <div class="content px-3 pb-4 row">
+                            <div class="caption col-md-9">
+                                <h2 class="mt-3">Studio Big Bang</h2>
+                                <span>Web Designs <span> / 18 Sep. 2018</span></span>
+                            </div>
+                            <div
+                                class="content-icon d-flex flex-wrap justify-content-end col-md-3 align-items-md-center">
+                                <a href="https://routeegy.github.io./Devfolio/portfolio-details.html"><i
+                                        class="fa-solid fa-circle-plus content-icon"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!---------------------- testimonial------------------------->
+    <section class="testimonial">
+        <div class="container-fluid">
+            <div id="carouselExampleSlidesOnly" class="carousel slide text-center py-5" data-bs-ride="carousel">
+                <div class="carousel-inner mt-5 pt-5">
+                    <div class="carousel-item active">
+                        <div class="carousel-img-1 d-flex flex-wrap justify-content-center">
+                            <img src="./images/testimonial-1.jpg" class="d-block rounded-circle" alt="testimonial-1">
+                        </div>
+                        <div class="carousel-content text-white mt-3">
+                            <span>XAVI ALONSO</span>
+                            <p class="text-white lead mt-4">
+                                Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit
+                                amet,
+                                consectetur adipiscing elit.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-img-2 d-flex flex-wrap justify-content-center">
+                            <img src="./images/testimonial-2.jpeg" class="d-block rounded-circle" alt="testimonial-2">
+                        </div>
+                        <div class="carousel-content text-white mt-3">
+                            <span class="text-uppercase">Marta Socrate</span>
+                            <p class="text-white lead mt-4">
+                                Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit
+                                amet,
+                                consectetur adipiscing elit.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators position-static mb-5 pb-5">
+                    <button type="button" data-bs-target="#carouselExampleSlidesOnly" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleSlidesOnly" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--------------------------blog----------------------------->
+    <section class="blog text-center pt-5 pb-1 pb-md-5" id="blog">
+        <div class="titles">
+            <h3 class="mt-4">Blog</h3>
+            <p class="p-after">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="container my-5 py-4">
+            <div class="inner row">
+                <div class="inner2 col-md-4">
+                    <div class="card text-start rounded-top-0">
+                        <figure class="position-relative">
+                            <img src="./images/post-1.jpg" class="card-img-top rounded-top-0 rounded-start-0"
+                                alt="post-1">
+                            <div class="label position-absolute text-uppercase px-3 pt-2  rounded-1">
+                                <h6>Travel</h6>
+                            </div>
+                        </figure>
+                        <div class="card-body">
+                            <a href="https://routeegy.github.io./Devfolio/blog-single.html">See more ideas about
+                                Travel</a>
+                            <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien
+                                massa,
+                                convallis a pellentesque nec, egestas non nisi.</p>
+                        </div>
+                        <div class="card-footer d-flex flex-wrap justify-content-between">
+                            <div class="footer-img">
+                                <a href="#home">
+                                    <img class="rounded-circle" src="./images/testimonial-1.jpg" alt="Morgan Freeman">
+                                    <span>Morgan Freeman</span>
+                                </a>
+                            </div>
+                            <div class="footer-caption">
+                                <i class="fa-solid fa-clock"></i>
+                                <span> 10 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card text-start rounded-top-0 rounded-end-2">
+                        <figure class="position-relative">
+                            <img src="./images/post-2.jpg" class="card-img-top rounded-top-0 rounded-end-2"
+                                alt="post-2">
+                            <div class="label position-absolute text-uppercase px-3 pt-2  rounded-1">
+                                <h6>Web Design</h6>
+                            </div>
+                        </figure>
+                        <div class="card-body">
+                            <a href="https://routeegy.github.io./Devfolio/blog-single.html">See more ideas about
+                                Travel</a>
+                            <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien
+                                massa,
+                                convallis a pellentesque nec, egestas non nisi.</p>
+                        </div>
+                        <div class="card-footer d-flex flex-wrap justify-content-between">
+                            <div class="footer-img ">
+                                <a href="#home">
+                                    <img class="rounded-circle" src="./images/testimonial-1.jpg" alt="Morgan Freeman">
+                                    <span>Morgan Freeman</span>
+                                </a>
+                            </div>
+                            <div class="footer-caption ">
+                                <i class="fa-solid fa-clock"></i>
+                                <span> 10 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inner2 col-md-4">
+                    <div class="card text-start rounded-top-0 rounded-end-2">
+                        <figure class="position-relative">
+                            <img src="./images/post-3.jpg"
+                                class="card-img-top rounded-top-0 rounded-start-0  rounded-end-2""
+                                alt=" post-3">
+                            <div class="label position-absolute text-uppercase px-3 pt-2  rounded-1">
+                                <h6>Web Design</h6>
+                            </div>
+                        </figure>
+                        <div class="card-body">
+                            <a href="https://routeegy.github.io./Devfolio/blog-single.html">See more ideas about
+                                Travel</a>
+                            <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien
+                                massa,
+                                convallis a pellentesque nec, egestas non nisi.</p>
+                        </div>
+                        <div class="card-footer d-flex flex-wrap justify-content-between">
+                            <div class="footer-img ">
+                                <a href="#home">
+                                    <img class="rounded-circle" src="./images/testimonial-1.jpg" alt="Morgan Freeman">
+                                    <span>Morgan Freeman</span>
+                                </a>
+                            </div>
+                            <div class="footer-caption ">
+                                <i class="fa-solid fa-clock"></i>
+                                <span> 10 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------ contact--------------------------->
+    <section class="contact py-5" id="contact">
+        <div class="inner px-2 pt-4">
+            <div class="container bg-white mt-5 pb-5 row mx-auto ">
+                <div class="message col-md-6">
+                    <h5>Send Message Us</h5>
+                    <form>
+                        <div class="name">
+                            <input type="text" class="form-control rounded-0 mb-3" id="exampleFormControlInput1"
+                                placeholder="Your Name">
+                        </div>
+                        <div class="email">
+                            <input type="email" class="form-control rounded-0 mb-3" id="exampleFormControlInput1"
+                                placeholder="Your Email">
+                        </div>
+                        <div class="subject">
+                            <input type="text" class="form-control rounded-0 mb-3" id="exampleFormControlInput1"
+                                placeholder="Subject">
+                        </div>
+                        <div class="text-area">
+                            <textarea name="messege" class="form-control rounded-0 mb-4" id="exampleFormControlInput1"
+                                rows="5" placeholder="Message"></textarea>
+                        </div>
+                        <div class="my-btn d-flex flex-wrap justify-content-center ">
+                            <button type="submit" class=" text-white px-3 py-2 rounded-5">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="get-in-touch col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p class="lead">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis dolorum dolorem
+                        soluta quidem
+                        expedita aperiam aliquid at. Totam magni ipsum suscipit amet? Autem nemo esse laboriosam ratione
+                        nobis mollitia inventore?</p>
+                    <ul>
+                        <li class="mb-1">
+                            <i class="fa-solid fa-location-dot"></i>
+                            329 WASHINGTON ST BOSTON, MA 02108
+                        </li>
+                        <li class="mb-1">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            (617) 557-0089
+                        </li>
+                        <li class="mb-1">
+                            <i class="fa-solid fa-envelope"></i>
+                            contact@example.com
+                        </li>
+                    </ul>
+                    <div class="contact-icons pb-4">
+                        <span class="rounded-circle p-1 me-2 w-100 h-100 rounded-circle">
+                            <a href="./index.html">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                        </span>
+                        <span class="rounded-circle p-1 me-2  w-100 h-100 rounded-circle">
+                            <a href="./index.html">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </span>
+                        <span class="rounded-circle p-1 me-2  w-100 h-100 rounded-circle">
+                            <a href="./index.html">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                        </span>
+                        <span class="rounded-circle p-1 me-2  w-100 h-100 rounded-circle">
+                            <a href="./index.html">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------- footer--------------------------->
+    <footer class="footer py-4">
+        <div class="container text-center">
+            <p class="text-white">© Copyright
+                <strong>DevFolio</strong>
+                . All Rights Reserved
+            </p>
+            <p class="text-white">
+                Designed by
+                <a class="text-white" href="https://bootstrapmade.com/">BootstrapMade</a>
+            </p>
+        </div>
+    </footer>
+
+
+    <!---------- Typed.js library-------->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+    <!---------- main js sheet----------->
+    <script src="./js/main.js"></script>
+    <!------- bootstrap framework ------->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
